@@ -138,6 +138,12 @@
   .snowfall{position:fixed;inset:0;pointer-events:none;z-index:4}
   @media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
   @media (min-width:700px){.hero .top,.hero .inner{max-width:640px;margin-left:auto;margin-right:auto;left:0;right:0}}
+  .fan{position:relative;display:grid;grid-template-columns:132px 1fr;gap:16px;align-items:center;background:linear-gradient(135deg,rgba(120,22,30,.55),rgba(14,27,46,.7));border:1px solid var(--line);border-radius:28px;padding:14px;overflow:hidden}
+  .fan img{width:132px;height:auto;aspect-ratio:4/5;object-fit:cover;border-radius:20px;box-shadow:0 10px 30px rgba(0,0,0,.35);transform:rotate(-2deg)}
+  .fan .lbl{font-size:12px;font-weight:800;letter-spacing:.12em;text-transform:uppercase;color:#ffb3b8}
+  .fan .nm{font-family:Fraunces,Georgia,serif;font-weight:600;font-size:30px;line-height:1.05;letter-spacing:-.02em;margin:4px 0 8px}
+  .fan p{margin:0;color:var(--snow2);font-size:14px;line-height:1.45}
+  .fan .badge{display:inline-block;margin-top:10px;font-size:12px;font-weight:800;padding:5px 10px;border-radius:99px;background:rgba(246,243,236,.12)}
 </style>
 </head>
 <body>
@@ -156,6 +162,16 @@
   <div class="wrap">
     <h2 style="margin-top:22px">Rovaniemi <em>right now</em></h2>
     <div id="wx" class="loading">Reading the sky...</div>
+    <h2>Our biggest <em>fan</em></h2>
+    <div class="fan">
+      <img src="crew/cees.webp" alt="Opa Cees in his Santa suit">
+      <div>
+        <div class="lbl">Loyal Lapland follower</div>
+        <div class="nm">Opa Cees</div>
+        <p>Following every step of the trip from home, thumbs up all the way.</p>
+        <span class="badge">🎅 Santa's #1 fan</span>
+      </div>
+    </div>
     <div class="spacer"></div>
   </div>
 </section>
